@@ -1,0 +1,25 @@
+{
+  "dataset": "AGNEWS",
+  "train_examples": 120000,
+  "test_examples": 7600,
+  "label_names": {
+    "0": "World",
+    "1": "Sports",
+    "2": "Business",
+    "3": "Sci/Tech"
+  },
+  "shots": [
+    5,
+    10,
+    20
+  ],
+  "seeds": [
+    13,
+    21,
+    42,
+    87,
+    100
+  ],
+  "method": "tfidf_logreg",
+  "model_name": null
+}

@@ -1,0 +1,2 @@
+﻿num_machines,total_cpu_cores,total_mem_GB,total_gpu,gpu_type_count,gpu_types
+1897,156576,948224,6742,6,"CPU, MISC, P100, T4, V100, V100M32"

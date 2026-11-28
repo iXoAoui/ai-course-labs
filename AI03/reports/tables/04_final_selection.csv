@@ -1,0 +1,2 @@
+﻿final_system,source_model,threshold,macro_b3_f,macro_purity_ip_f,selection_reason
+AI03,AI03_TFIDF_CHAR,0.9,0.5406084731541202,0.6098619997028738,prefer_non_svd_when_svd_gain_below_0.05

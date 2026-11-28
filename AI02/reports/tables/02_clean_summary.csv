@@ -1,0 +1,2 @@
+﻿raw_job_rows,raw_task_rows,terminated_valid_job_rows,terminated_valid_task_rows,merged_rows_before_filter,clean_task_rows,can_fit_one_machine_rows,missing_plan_gpu_filled_as_zero,window_seconds
+1055501,1261050,732355,885073,883236,883236,883236,223965,600

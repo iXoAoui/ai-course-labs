@@ -1,0 +1,59 @@
+COMMAND
+C:\Program Files (x86)\Common Files\Oracle\Java\javapath\java.EXE -cp D:\pycharm\AI03\data\raw\weps\weps-1\scorer\wepsEvaluation.jar es.nlp.uned.weps.evaluation.SystemScorer D:\pycharm\AI03\data\raw\weps\weps-1\test\truth_files\official_annotation D:\pycharm\AI03\reports\systems D:\pycharm\AI03\reports\official_eval -ALLMEASURES -AllInOne -OneInOne -Combined -overwrite -average
+
+STDOUT
+WePS 2007 Evaluation Package (http://nlp.uned.es/weps)
+
+Key clustering files path:    D:\pycharm\AI03\data\raw\weps\weps-1\test\truth_files\official_annotation
+Answer clustering files path: D:\pycharm\AI03\reports\systems
+Output evaluation files path: D:\pycharm\AI03\reports\official_eval
+Measures:                     [P, IP, FMeasure_0.5_P-IP, BEP, BER, FMeasure_0.5_BEP-BER, PM, PJ, PR, ]
+Baselines:                    [ALL_IN_ONE_BASELINE, ONE_IN_ONE_BASELINE, COMBINED_BASELINE]
+Overwrite:                    true
+
+Evaluating clustering answers (team AI03) from D:\pycharm\AI03\reports\systems\AI03
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\AI03.eval
+
+Evaluating clustering answers (team AI03_TFIDF) from D:\pycharm\AI03\reports\systems\AI03_TFIDF
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\AI03_TFIDF.eval
+
+Evaluating clustering answers (team AI03_TFIDF_CHAR) from D:\pycharm\AI03\reports\systems\AI03_TFIDF_CHAR
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\AI03_TFIDF_CHAR.eval
+
+Evaluating clustering answers (team AI03_TFIDF_CHAR_SVD) from D:\pycharm\AI03\reports\systems\AI03_TFIDF_CHAR_SVD
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\AI03_TFIDF_CHAR_SVD.eval
+
+Evaluating clustering answers (team AI03_TFIDF_SVD) from D:\pycharm\AI03\reports\systems\AI03_TFIDF_SVD
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\AI03_TFIDF_SVD.eval
+
+Evaluating clustering answers (team ALL_IN_ONE) from D:\pycharm\AI03\reports\systems\ALL_IN_ONE
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\ALL_IN_ONE.eval
+
+Evaluating clustering answers (team ONE_IN_ONE) from D:\pycharm\AI03\reports\systems\ONE_IN_ONE
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\ONE_IN_ONE.eval
+
+Evaluating clustering answers (baseline ALL_IN_ONE_BASELINE)
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\ALL_IN_ONE_BASELINE.eval
+
+Evaluating clustering answers (baseline ONE_IN_ONE_BASELINE)
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\ONE_IN_ONE_BASELINE.eval
+
+Evaluating clustering answers (baseline COMBINED_BASELINE)
+Saving team evaluation to: D:\pycharm\AI03\reports\official_eval\COMBINED_BASELINE.eval
+
+
+
+topic	BEP	BER	FMeasure_0.5_BEP-BER	FMeasure_0.5_P-IP	IP	P	PJ	PM	PR	
+
+AI03	0,88	0,55	0,64	0,66	0,65	0,76	0,15	0,32	0,84	
+AI03_TFIDF	0,92	0,54	0,64	0,66	0,63	0,79	0,15	0,33	0,84	
+AI03_TFIDF_CHAR	0,88	0,55	0,64	0,66	0,65	0,76	0,15	0,32	0,84	
+AI03_TFIDF_CHAR_SVD	0,65	0,61	0,57	0,58	0,7	0,58	0,14	0,29	0,79	
+AI03_TFIDF_SVD	0,69	0,6	0,59	0,59	0,69	0,61	0,16	0,32	0,83	
+ALL_IN_ONE	0,18	0,98	0,25	0,36	1,0	0,25	0,17	0,34	0,17	
+ALL_IN_ONE_BASELINE	0,18	0,98	0,25	0,4	1,0	0,29	0,17	0,34	0,17	
+COMBINED_BASELINE	0,17	0,99	0,24	0,78	1,0	0,64	0,17	0,34	0,17	
+ONE_IN_ONE	1,0	0,43	0,57	0,57	0,47	0,85	0,0	1,0	0,83	
+ONE_IN_ONE_BASELINE	1,0	0,43	0,57	0,61	0,47	1,0	0,0	1,0	0,83	
+
+STDERR

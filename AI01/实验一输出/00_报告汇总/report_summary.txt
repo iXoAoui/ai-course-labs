@@ -1,0 +1,26 @@
+人工智能实验一：网络异常事件类型预测
+========================================
+原始数据行数：99809
+原始数据列数：66
+删除重复行数：6980
+清洗后行数：92829
+过滤明显无效行后行数：92829
+最终建模列数（含标签）：59
+训练集比例：2/3
+测试集比例：1/3
+特征选择方法：SelectKBest + chi2
+保留特征数：300
+
+固定测试集模型评价：
+                              model  accuracy  balanced_accuracy  precision_macro  recall_macro  f1_macro  precision_weighted  recall_weighted  f1_weighted  auc_macro_ovr
+             MajorityClass_Baseline  0.245096           0.062500         0.015318      0.062500  0.024606            0.060072         0.245096     0.096494            NaN
+           NaiveBayes_MultinomialNB  0.916007           0.948730         0.793900      0.948730  0.836309            0.940337         0.916007     0.922392       0.996782
+DecisionTree_DecisionTreeClassifier  0.987461           0.989425         0.958267      0.989425  0.966802            0.991821         0.987461     0.988899       0.996573
+                  ANN_MLPClassifier  0.998190           0.992785         0.999057      0.992785  0.995832            0.998192         0.998190     0.998190       0.999590
+
+最佳模型：ANN_MLPClassifier
+
+10 folds * 10 rounds 鲁棒性汇总：
+                              model  accuracy_mean  accuracy_std  balanced_accuracy_mean  balanced_accuracy_std  f1_macro_mean  f1_macro_std  auc_macro_ovr_mean  auc_macro_ovr_std
+DecisionTree_DecisionTreeClassifier       0.985618      0.003247                0.992068               0.004533       0.967589      0.009735            0.998644           0.002337
+           NaiveBayes_MultinomialNB       0.931703      0.002966                0.958069               0.005762       0.860281      0.005552            0.997063           0.000662

@@ -1,0 +1,4 @@
+method,model_name,shot,accuracy
+sbert_logreg,all-mpnet-base-v2-main,5,0.7464473684210526
+sbert_logreg,all-mpnet-base-v2-main,10,0.78
+sbert_logreg,all-mpnet-base-v2-main,20,0.8280263157894737

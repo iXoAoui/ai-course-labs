@@ -1,0 +1,58 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== 数据集（体积大，按 README 说明自行下载放置）=====
+data/
+*/data/
+AI01/第一个实验数据event.csv
+AI04/ag_news/
+AI04/data/
+*.csv
+*.tsv
+*.parquet
+*.arrow
+*.jsonl
+
+# 只保留结果表格与图片
+!AI01/实验一输出/**/*.csv
+!AI02/reports/tables/**/*.csv
+!AI03/reports/tables/**/*.csv
+!AI04/results/**/*.csv
+
+# ===== 模型 / 二进制 =====
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+AI04/all-mpnet-base-v2-main/
+AI04/.cache/
+.cache/
+
+# ===== 日志 / 临时 =====
+*.log
+logs/
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+method,model_name,shot,accuracy
+tfidf_logreg,,5,0.44763157894736844
+tfidf_logreg,,10,0.5410526315789473
+tfidf_logreg,,20,0.6331578947368421

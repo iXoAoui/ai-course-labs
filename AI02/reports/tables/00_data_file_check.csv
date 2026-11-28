@@ -1,0 +1,8 @@
+﻿table,header_exists,csv_exists,tar_gz_exists,csv_size_MB,num_columns,columns
+pai_job_table,True,True,True,127.11,6,"job_name, inst_id, user, status, start_time, end_time"
+pai_task_table,True,True,True,108.15,10,"job_name, task_name, inst_num, status, start_time, end_time, plan_cpu, plan_mem, plan_gpu, gpu_type"
+pai_instance_table,True,True,True,1883.68,9,"job_name, task_name, inst_name, worker_name, inst_id, status, start_time, end_time, machine"
+pai_sensor_table,True,True,True,1007.94,16,"job_name, task_name, worker_name, inst_id, machine, gpu_name, cpu_usage, gpu_wrk_util, avg_mem, max_mem, avg_gpu_wrk_mem, max_gpu_wrk_mem ..."
+pai_group_tag_table,True,True,True,110.17,5,"inst_id, user, gpu_type_spec, group, workload"
+pai_machine_spec,True,True,True,0.07,5,"machine, gpu_type, cap_cpu, cap_mem, cap_gpu"
+pai_machine_metric,True,True,True,417.11,12,"worker_name, machine, start_time, end_time, machine_cpu_iowait, machine_cpu_kernel, machine_cpu_usr, machine_gpu, machine_load_1, machine_net_receive, machine_num_worker, machine_cpu"

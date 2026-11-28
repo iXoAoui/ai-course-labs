@@ -1,0 +1,4 @@
+﻿split,split_dir_exists,description_files,truth_files,web_pages_dir_exists,web_page_files,link_pointer_exists,link_pointer
+training,True,49,49,True,1226,True,https://www.dropbox.com/s/j28n9a3qh04idma/weps1-training-web_pages.zip?dl=0
+test,True,30,30,True,1059,True,https://www.dropbox.com/s/j28n9a3qh04idma/weps1-training-web_pages.zip?dl=0
+scorer,True,0,0,False,0,True,D:\pycharm\AI03\data\raw\weps\weps-1\scorer\wepsEvaluation.jar

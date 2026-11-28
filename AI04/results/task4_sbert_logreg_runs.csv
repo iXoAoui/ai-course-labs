@@ -1,0 +1,16 @@
+method,model_name,shot,seed,accuracy
+sbert_logreg,all-mpnet-base-v2-main,5,13,0.7496052631578948
+sbert_logreg,all-mpnet-base-v2-main,5,21,0.6734210526315789
+sbert_logreg,all-mpnet-base-v2-main,5,42,0.7464473684210526
+sbert_logreg,all-mpnet-base-v2-main,5,87,0.7178947368421053
+sbert_logreg,all-mpnet-base-v2-main,5,100,0.6794736842105263
+sbert_logreg,all-mpnet-base-v2-main,10,13,0.7822368421052631
+sbert_logreg,all-mpnet-base-v2-main,10,21,0.728421052631579
+sbert_logreg,all-mpnet-base-v2-main,10,42,0.78
+sbert_logreg,all-mpnet-base-v2-main,10,87,0.7805263157894737
+sbert_logreg,all-mpnet-base-v2-main,10,100,0.7757894736842105
+sbert_logreg,all-mpnet-base-v2-main,20,13,0.8155263157894737
+sbert_logreg,all-mpnet-base-v2-main,20,21,0.7740789473684211
+sbert_logreg,all-mpnet-base-v2-main,20,42,0.8280263157894737
+sbert_logreg,all-mpnet-base-v2-main,20,87,0.8186842105263158
+sbert_logreg,all-mpnet-base-v2-main,20,100,0.8328947368421052
